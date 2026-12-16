@@ -41,9 +41,6 @@ class Developer:
             "Artificial Intelligence"
         ]
 
-    def currently_building(self):
-        return "Something worth shipping."
-
 me = Developer()
 ```
 
@@ -55,47 +52,20 @@ I believe good software isn't just about making things work. It's about making t
 
 ---
 
-## `tech --stack`
-
 <div align="center">
-
-### Languages
+<br />
 
 <img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css" />
 
-### Backend & Databases
-
 <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,postgres,mysql" />
 
-### Frontend & Frameworks
-
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
-
-### Tools & Infrastructure
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,bash,docker,vscode" />
 
 </div>
 
----
-
-## `git status`
-
-<div align="center">
-
-<a href="https://github.com/abubakrhoseini">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abubakrhoseini&show_icons=true&hide_border=true&bg_color=09090b&title_color=818cf8&icon_color=818cf8&text_color=c9d1d9&ring_color=818cf8" />
-</a>
-
-<a href="https://github.com/abubakrhoseini">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abubakrhoseini&layout=compact&hide_border=true&bg_color=09090b&title_color=818cf8&text_color=c9d1d9" />
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=abubakrhoseini&theme=transparent&hide_border=true&background=09090b&ring=818cf8&fire=818cf8&currStreakLabel=818cf8&sideLabels=c9d1d9&dates=888888" width="75%" />
-
-</div>
+<br />
 
 ---
 
